@@ -1,0 +1,17 @@
+{
+  "name": "Originals — Performance & Lifestyle Footwear",
+  "short_name": "Originals",
+  "description": "Shop Originals sneakers, running shoes, leather classics, and sustainable footwear crafted for everyday motion.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#0E0E10",
+  "icons": [
+    {
+      "src": "/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

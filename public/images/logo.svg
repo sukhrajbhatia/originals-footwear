@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 40" width="184" height="40" fill="none" role="img" aria-label="Originals">
+  <rect width="40" height="40" rx="10" fill="#0E0E10"/>
+  <path d="M10.5 20C10.5 14.4772 14.9772 10 20.5 10H29.5L26 15.4H20.2C17.45 15.4 15.5 17.4 15.5 20C15.5 22.6 17.45 24.6 20.2 24.6H29.5L26 30H20.5C14.9772 30 10.5 25.5228 10.5 20Z" fill="#F7F5F0"/>
+  <path d="M22.5 17.5H31.5L29.2 22.5H20.2L22.5 17.5Z" fill="#E03A2F"/>
+  <text x="50" y="27" fill="#0E0E10" font-family="Archivo, system-ui, -apple-system, sans-serif" font-weight="900" font-size="22" letter-spacing="1.6">ORIGINALS</text>
+  <circle cx="177" cy="24.5" r="2.5" fill="#E03A2F"/>
+</svg>
